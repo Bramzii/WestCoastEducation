@@ -1,0 +1,11 @@
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\bin\Debug\net9.0\Education.Domain.deps.json
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\bin\Debug\net9.0\Education.Domain.dll
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\bin\Debug\net9.0\Education.Domain.pdb
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.AssemblyInfoInputs.cache
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.AssemblyInfo.cs
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.csproj.CoreCompileInputs.cache
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.dll
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\refint\Education.Domain.dll
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\Education.Domain.pdb
+C:\Users\beddi\desktop\WestCoastEducation\Education.Domain\obj\Debug\net9.0\ref\Education.Domain.dll
